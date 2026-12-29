@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#254d42">
+<title>Whose Tail? · 谁的尾巴？</title>
+<link rel="preload" href="assets/wood.webp" as="image">
+<link rel="preload" href="assets/brook.webp" as="image">
+<link rel="stylesheet" href="book.css">
+</head><body>
+<main id="theater" aria-label="Whose Tail? An interactive picture book">
+<div id="forest"></div>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg">
+ <defs id="inks"></defs>
+ <g id="set"></g><g id="cast"></g><g id="near"></g><g id="dust" pointer-events="none"></g><g id="sheet" pointer-events="none"></g>
+</svg>
+<canvas id="fibers"></canvas>
+<div id="caption" aria-live="polite" hidden></div>
+<div id="toolbar">
+<button id="home" aria-label="Back to cover" hidden><svg viewBox="0 0 40 40"><path d="M4 18 20 5 36 18M9 15V34H16V24H24V34H31V15"/></svg></button>
+<button id="sound" aria-label="Mute" aria-pressed="false"><svg viewBox="0 0 40 40"><path d="M5 16H11L20 8V32L11 24H5Z" fill="currentColor"/><path class="on" d="M26 14Q31 20 26 26M31 9Q41 20 31 31"/><path class="off" d="M26 16L35 25M35 16L26 25"/></svg></button>
+<button id="repeat" aria-label="Hear again" hidden><svg viewBox="0 0 40 40"><path d="M6 7V17H16M7 16A13 13 0 1 1 8 27"/></svg></button>
+</div>
+<button id="go" aria-label="Play Whose Tail?"><svg viewBox="0 0 68 68"><path d="M20 15Q20 7 28 11L59 30Q64 34 59 38L28 57Q20 61 20 53Z"/></svg></button>
+</main>
+<script src="paper.js"></script><script src="speech.js"></script><script src="cast.js"></script><script src="book.js"></script>
+</body></html>
